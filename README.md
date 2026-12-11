@@ -13,8 +13,5 @@ A simple and responsive Currency Converter built using HTML, CSS, and JavaScript
 - CSS
 - JavaScript
 
-## 📸 Preview
-(screenshot)
-
 ## 👨‍💻 Author
-itsBilalDev
+Ayesha-tabasum
